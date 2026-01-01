@@ -4,24 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <title>Tony Kurian | Portfolio</title>
-
-    <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Main CSS -->
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
-
-    <!-- Particles.js CDN -->
     <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-
-    <!-- Custom JS -->
     <script defer src="{% static 'js/particles.js' %}"></script>
     <script defer src="{% static 'js/animation.js' %}"></script>
 </head>
-
 <body>
-
-    <!-- Floating Tech Icons Background -->
 <div class="tech-bg">
     <img src="{% static 'icons/react.svg' %}" class="tech-icon react" alt="React">
     <img src="{% static 'icons/django.svg' %}" class="tech-icon django" alt="Django">
@@ -30,18 +19,9 @@
     <img src="{% static 'icons/html5.svg' %}" class="tech-icon html" alt="HTML">
     <img src="{% static 'icons/css.svg' %}" class="tech-icon css" alt="CSS">
 </div>
-
-
-    <!-- Animated Gradient Background -->
     <div class="bg-animation"></div>
-
-    <!-- Dark Overlay for Readability -->
     <div class="bg-overlay"></div>
-
-    <!-- Particles Container -->
     <div id="particles-js"></div>
-
-    <!-- Navigation -->
     <nav>
         <a href="/">Home</a>
         <a href="/about/">About</a>
@@ -49,11 +29,8 @@
         <a href="/projects/">Projects</a>
         <a href="/contact/">Contact</a>
     </nav>
-
-    <!-- Page Content -->
     <main>
         {% block content %}{% endblock %}
     </main>
-
 </body>
 </html>

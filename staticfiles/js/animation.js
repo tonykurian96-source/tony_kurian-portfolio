@@ -1,4 +1,3 @@
-// Smooth fade-in animation
 document.addEventListener("DOMContentLoaded", () => {
     document.body.style.opacity = 0;
     setTimeout(() => {
